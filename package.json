@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-Pure-Moment/",
+    "build": "vite build --base=/js_128_konorezzova-spec/",
     "preview": "vite preview"
   },
   "devDependencies": {
